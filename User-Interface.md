@@ -19,9 +19,10 @@ When you ready to start the game, you can click to PLAY button. Besides, you can
 ![](http://i.imgur.com/oxychTn.png)
 
 
-When you click the PLAY button, the screen will look like: 
+When you click the PLAY button and matched an opponent, the screen will look like: 
 ![](http://i.imgur.com/IuOVgiU.png)
 
+when it is your turn, you can able to click to the opponent's map to sink their ship. When 
 
 
   
