@@ -5,4 +5,4 @@ Welcome to the Battleship wiki!
 3. [Game screens and flow](https://github.com/nhivannguyen/Battleship/wiki/Game-Screens-and-Flow)
 4. [User Interface](https://github.com/nhivannguyen/Battleship/wiki/User-Interface)
 5. Gameplay
-6. Assets
+6. [Assets](https://github.com/nhivannguyen/Battleship/wiki/Assets)
