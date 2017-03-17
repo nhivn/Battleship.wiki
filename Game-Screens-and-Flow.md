@@ -7,4 +7,5 @@ Game screens coming soon...
 Pressing the Anchor Button would launch the Main Menu.
 
 # Main Menu
+![Main Menu](http://i.imgur.com/bm8JF3Q.jpg).
 
