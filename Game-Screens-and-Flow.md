@@ -1,1 +1,1 @@
-<game screens...coming soon>
+<game screens coming soon>
