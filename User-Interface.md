@@ -11,4 +11,4 @@ The map of your ships can be random or reset by 2 options on bottom.
 
 ![](http://i.imgur.com/pP08uLP.png)
 
-**# Ready to start**  
+**## Ready to start**  
