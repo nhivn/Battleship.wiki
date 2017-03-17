@@ -1,4 +1,4 @@
-#Gameplay
+# Gameplay
 ***
 The aim of **Battleship** is to defeat your opponent by destroying all of their ships.
 
