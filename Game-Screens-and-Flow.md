@@ -20,3 +20,6 @@ Pressing the Anchor Button would launch the Main Menu.
 
 # Closing Screen
 ![Closing Screen](http://i.imgur.com/wBXAEZq.jpg)
+
+# Gameflow Diagram
+![Gameflow Diagram](http://i.imgur.com/ePcyfyz.png)
