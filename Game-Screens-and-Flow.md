@@ -10,7 +10,7 @@ Pressing the Anchor Button would launch the Main Menu.
 ![Main Menu](http://i.imgur.com/bm8JF3Q.jpg)
 
 # Options
-![Options](hthttp://i.imgur.com/8xTkb2E.jpg)
+![Options](http://i.imgur.com/TnYm1uX.jpg)
 
 # In Game
 ![In Game](http://i.imgur.com/CuBNJPO.jpg)
