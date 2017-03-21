@@ -12,7 +12,7 @@ Pressing the Anchor Button would launch the Main Menu.
 # Options
 ![Options](hthttp://i.imgur.com/8xTkb2E.jpg)
 
-#In Game
+# In Game
 ![In Game](http://i.imgur.com/CuBNJPO.jpg)
 
 # High Scores
