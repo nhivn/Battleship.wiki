@@ -27,7 +27,7 @@ when it is your turn, you can able to click to the opponent's map to sink their 
 
 ![](http://i.imgur.com/FvSDj4s.png)
 
-when you can sink all opponent's ships, it means you are win 
+when you can sink all opponent's ships, it means you are winner
 
 ![](http://i.imgur.com/7zkNwiv.png)
 
