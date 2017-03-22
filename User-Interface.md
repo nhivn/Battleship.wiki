@@ -1,3 +1,4 @@
+There is a online type of BattleShip game. 
 **#Game Page**
 ![](http://i.imgur.com/l3OzMn9.png)
 
@@ -22,7 +23,12 @@ When you ready to start the game, you can click to PLAY button. Besides, you can
 When you click the PLAY button and matched an opponent, the screen will look like: 
 ![](http://i.imgur.com/IuOVgiU.png)
 
-when it is your turn, you can able to click to the opponent's map to sink their ship. When 
+when it is your turn, you can able to click to the opponent's map to sink their ship. When the ship is clicked, the red square appear, on the contrary, a black point is presented. 
 
+![](http://i.imgur.com/FvSDj4s.png)
+
+when you can sink all opponent's ships, it means you are win 
+
+![](http://i.imgur.com/7zkNwiv.png)
 
   
