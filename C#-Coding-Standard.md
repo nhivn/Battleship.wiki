@@ -1,4 +1,4 @@
-C# Coding Standard
+
 1.	Name Conventions:
 a.	General guidelines:
 •	Camel Case and Pascal Case names are usually used
