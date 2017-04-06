@@ -8,4 +8,4 @@ Welcome to the Battleship wiki!
 6. [Assets](https://github.com/nhivannguyen/Battleship/wiki/Assets)
 7. [C# Coding Standard](https://github.com/nhivannguyen/Battleship/wiki/C%23-Coding-Standard)
 8. [Existing Document](https://github.com/nhivannguyen/Battleship/wiki/Existing-Document)
-9. [Missing Code Document]()
+9. [Missing Code Document](https://github.com/nhivannguyen/Battleship/wiki/Missing-Code-Documentation)
