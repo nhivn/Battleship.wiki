@@ -7,3 +7,5 @@ Welcome to the Battleship wiki!
 5. [Gameplay](https://github.com/nhivannguyen/Battleship/wiki/Gameplay)
 6. [Assets](https://github.com/nhivannguyen/Battleship/wiki/Assets)
 7. [C# Coding Standard](https://github.com/nhivannguyen/Battleship/wiki/C%23-Coding-Standard)
+8. [Existing Document]()
+9. [Missing Code Document]()
