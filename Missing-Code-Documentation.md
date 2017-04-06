@@ -1,6 +1,5 @@
 ==DeploymentController:
-1.
-(Missing comment)
+1.(Missing comment)
  	Public Sub HandleDeploymentInput()
         If SwinGame.KeyTyped(KeyCode.VK_ESCAPE) Then
             AddNewState(GameState.ViewingGameMenu)
@@ -38,6 +37,7 @@
         End If
     End Sub
 2. Some statements are hide:
+
   Public Sub DrawDeployment()
         DrawField(HumanPlayer.PlayerGrid, HumanPlayer, True)
 
