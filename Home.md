@@ -9,3 +9,4 @@ Welcome to the Battleship wiki!
 7. [C# Coding Standard](https://github.com/nhivannguyen/Battleship/wiki/C%23-Coding-Standard)
 8. [Existing Document](https://github.com/nhivannguyen/Battleship/wiki/Existing-Document)
 9. [Missing Code Document](https://github.com/nhivannguyen/Battleship/wiki/Missing-Code-Documentation)
+10. [Equivalence Test] (https://github.com/nhivannguyen/Battleship/wiki/Conversion-Equivalence-Tests)
