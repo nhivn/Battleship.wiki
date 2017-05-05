@@ -1,6 +1,7 @@
-==DeploymentController:
+##  DeploymentController:
 1.(Missing comment)
- 	Public Sub HandleDeploymentInput()
+
+ 	`Public Sub HandleDeploymentInput()
         If SwinGame.KeyTyped(KeyCode.VK_ESCAPE) Then
             AddNewState(GameState.ViewingGameMenu)
         End If
@@ -35,13 +36,14 @@
                 HumanPlayer.RandomizeDeployment()
             End If
         End If
-    End Sub
-2. Some statements are hide:
+    End Sub`
 
-  Public Sub DrawDeployment()
+2. Some statements are hidden:
+
+  `Public Sub DrawDeployment()
         DrawField(HumanPlayer.PlayerGrid, HumanPlayer, True)
 
-        'Draw the Left/Right and Up/Down buttons
+        Draw the Left/Right and Up/Down buttons
         If _currentDirection = Direction.LeftRight Then
             SwinGame.DrawBitmap(GameImage("LeftRightButton"), LEFT_RIGHT_BUTTON_LEFT, TOP_BUTTONS_TOP)
             'SwinGame.DrawText("U/D", Color.Gray, GameFont("Menu"), UP_DOWN_BUTTON_LEFT, TOP_BUTTONS_TOP)
@@ -52,7 +54,7 @@
             'SwinGame.DrawText("L/R", Color.Gray, GameFont("Menu"), LEFT_RIGHT_BUTTON_LEFT, TOP_BUTTONS_TOP)
         End If
 
-        'DrawShips
+        DrawShips
         For Each sn As ShipName In [Enum].GetValues(GetType(ShipName))
             Dim i As Integer
             i = Int(sn) - 1
@@ -79,11 +81,13 @@
         SwinGame.DrawBitmap(GameImage("RandomButton"), RANDOM_BUTTON_LEFT, TOP_BUTTONS_TOP)
 
         DrawMessage()
-    End Sub
+    End Sub`
 
-===DiscoveryController
+##DiscoveryController
+
 3. Missing comment:
-	  Public Sub DrawDiscovery()
+
+	  `Public Sub DrawDiscovery()
         Const SCORES_LEFT As Integer = 172
         Const SHOTS_TOP As Integer = 157
         Const HITS_TOP As Integer = 206
@@ -103,11 +107,13 @@
         SwinGame.DrawText(HumanPlayer.Missed.ToString(), Color.White, GameFont("Menu"), SCORES_LEFT, SPLASH_TOP)
     End Sub
 
-End Module
+End Module`
 
-====EndingGameController
+##EndingGameController
+
 4. missing comment:
-	  Public Sub DrawEndOfGame()
+
+	  `Public Sub DrawEndOfGame()
         DrawField(ComputerPlayer.PlayerGrid, ComputerPlayer, True)
         DrawSmallField(HumanPlayer.PlayerGrid, HumanPlayer)
 
@@ -116,21 +122,24 @@ End Module
         Else
             SwinGame.DrawTextLines("-- WINNER --", Color.White, Color.Transparent, GameFont("ArialLarge"), FontAlignment.AlignCenter, 0, 250, SwinGame.ScreenWidth(), SwinGame.ScreenHeight())
         End If
-    End Sub
+    End Sub`
 
 5. missing comment:  
-	Public Sub HandleEndOfGameInput()
+
+	`Public Sub HandleEndOfGameInput()
         If SwinGame.MouseClicked(MouseButton.LeftButton) _
             OrElse SwinGame.KeyTyped(KeyCode.VK_RETURN) _
             OrElse SwinGame.KeyTyped(KeyCode.VK_ESCAPE) Then
             ReadHighScore(HumanPlayer.Score)
             EndCurrentState()
         End If
-    End Sub
+    End Sub`
 
-====GameController:
+##GameController:
+
 6. missing comment:
-	Private Sub GridChanged(ByVal sender As Object, ByVal args As EventArgs)
+
+	`Private Sub GridChanged(ByVal sender As Object, ByVal args As EventArgs)
         DrawScreen()
         SwinGame.RefreshScreen()
     End Sub
@@ -153,10 +162,11 @@ End Module
         Audio.PlaySoundEffect(GameSound("Miss"))
 
         DrawAnimationSequence()
-    End Sub
+    End Sub`
 
 7.
-	 Private Sub AttackCompleted(ByVal sender As Object, ByVal result As AttackResult)
+
+	 `Private Sub AttackCompleted(ByVal sender As Object, ByVal result As AttackResult)
         Dim isHuman As Boolean
         isHuman = _theGame.Player Is HumanPlayer
 
@@ -193,16 +203,21 @@ End Module
             Case ResultOfAttack.ShotAlready
                 Audio.PlaySoundEffect(GameSound("Error"))
         End Select
-    End Sub
+    End Sub`
 
-=====GameLogic
-=====GameResources
+##GameLogic
+
+###GameResources
+
 8. this file
 
-=====GameSate
-=====HighScoreController
+##GameState
+
+###HighScoreController
+
 9.
-	Private Sub LoadScores()
+
+	`Private Sub LoadScores()
         Dim filename As String
         filename = SwinGame.PathToResource("highscores.txt")
 
@@ -228,10 +243,11 @@ End Module
             _Scores.Add(s)
         Next
         input.Close()
-    End Sub
+    End Sub`
 
 10. 
-	Private Sub SaveScores()
+
+	`Private Sub SaveScores()
         Dim filename As String
         filename = SwinGame.PathToResource("highscores.txt")
 
@@ -245,37 +261,41 @@ End Module
         Next
 
         output.Close()
-    End Sub
+    End Sub`
 
+###MenuController
 
-====MenuController
 11. hidden:
-	Public Sub DrawMainMenu()
+
+	`Public Sub DrawMainMenu()
         'Clears the Screen to Black
         'SwinGame.DrawText("Main Menu", Color.White, GameFont("ArialLarge"), 50, 50)
 
         DrawButtons(MAIN_MENU)
-    End Sub
+    End Sub`
 
 12. hidden:
-	 Public Sub DrawGameMenu()
+
+	 `Public Sub DrawGameMenu()
         'Clears the Screen to Black
         'SwinGame.DrawText("Paused", Color.White, GameFont("ArialLarge"), 50, 50)
 
         DrawButtons(GAME_MENU)
-    End Sub
+    End Sub`
 
 13. hidden:
-	Public Sub DrawSettings()
+
+	`Public Sub DrawSettings()
         'Clears the Screen to Black
         'SwinGame.DrawText("Settings", Color.White, GameFont("ArialLarge"), 50, 50)
 
         DrawButtons(MAIN_MENU)
         DrawButtons(SETUP_MENU, 1, 1)
-    End Sub 
+    End Sub` 
 
 14. hidden:
-	Private Sub DrawButtons(ByVal menu As Integer, ByVal level As Integer, ByVal xOffset As Integer)
+
+	`Private Sub DrawButtons(ByVal menu As Integer, ByVal level As Integer, ByVal xOffset As Integer)
         Dim btnTop As Integer
 
         btnTop = MENU_TOP - (MENU_GAP + BUTTON_HEIGHT) * level
@@ -290,11 +310,12 @@ For i  = 0 To _menuStructure(menu).Length - 1
                 SwinGame.DrawRectangle(HIGHLIGHT_COLOR, btnLeft, btnTop, BUTTON_WIDTH, BUTTON_HEIGHT)
             End If
         Next
-    End Sub
+    End Sub`
 
-====UtilityController:
+##UtilityController:
+
 15.
-	   Public Sub DrawBackground()
+	   `Public Sub DrawBackground()
 
         Select Case CurrentState
             Case GameState.ViewingMainMenu, GameState.ViewingGameMenu, GameState.AlteringSettings, GameState.ViewingHighScores
@@ -366,11 +387,13 @@ For i  = 1 To ANIMATION_CELLS * FRAMES_PER_CELL
             DrawScreen()
         Next
     End Sub
-End Module
+End Module`
 
-=====AlHardPlayer:
+##AIHardPlayer:
+
 16.
-	 Private Sub MoveToTopOfStack(ByVal row As Integer, ByVal column As Integer)
+
+	 `Private Sub MoveToTopOfStack(ByVal row As Integer, ByVal column As Integer)
         Dim _NoMatch As New Stack(Of Target)()
         Dim _Match As New Stack(Of Target)()
 
@@ -391,10 +414,11 @@ End Module
         For Each t As Target In _Match
             _Targets.Push(t)
         Next
-    End Sub
+    End Sub`
 
-17. 	
-	Private Sub AddTarget(ByVal row As Integer, ByVal column As Integer)
+17. 
+	
+	`Private Sub AddTarget(ByVal row As Integer, ByVal column As Integer)
 
         If (row >= 0 AndAlso column >= 0 _
             AndAlso row < EnemyGrid.Height _
@@ -403,44 +427,49 @@ End Module
 
             _Targets.Push(New Target(New Location(row, column), _CurrentTarget.ShotAt))
         End If
-    End Sub
+    End Sub`
 
-====AlMediumPlayer
-====AlOption
-====AlPlayer
-====AttackResult
-====BattleshipGame
-====Direction
-====ISeaGrid
-====Player
-====ResultofAttack
-====SeaGrid
-====SeaGridAdapter
-====Ship
-====ShipName
+###AIMediumPlayer
+###AIOption
+###AIPlayer
+###AttackResult
+###BattleshipGame
+###Direction
+###ISeaGrid
+###Player
+###ResultofAttack
+###SeaGrid
+###SeaGridAdapter
+###Ship
+###ShipName
+
 18. 
-	Public Enum ShipName
+
+	`Public Enum ShipName
     None = 0
     Tug = 1
     Submarine = 2
     Destroyer = 3
     Battleship = 4
     AircraftCarrier = 5
-End Enum
+End Enum`
 
-====Tile
+##Tile
+
 19.
-	 Public Property Shot() As Boolean
+
+	` Public Property Shot() As Boolean
         Get
             Return _Shot
         End Get
         Set(ByVal value As Boolean)
             _Shot = value
         End Set
-    End Property
+    End Property`
 
 20.
-	  Public Property Ship() As Ship
+
+	 `Public Property Ship() As Ship
         Get
             Return _Ship
         End Get
@@ -454,10 +483,11 @@ End Enum
                 Throw New InvalidOperationException("There is already a ship at [" & Row & ", " & Column & "]")
             End If
         End Set
-    End Property
+    End Property`
 
 21. 
-	Friend Sub Shoot()
+
+	`Friend Sub Shoot()
         If (False = Shot) Then
             Shot = True
             If _Ship IsNot Nothing Then
@@ -466,9 +496,7 @@ End Enum
         Else
             Throw New ApplicationException("You have already shot this square")
         End If
-    End Sub
-
-=====TileView
+    End Sub`
 
 
 	
